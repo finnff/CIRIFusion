@@ -1,0 +1,26 @@
+# CIRI Ablation Study Configuration
+# Extends default.yaml with ablation-specific settings
+
+extends: default.yaml
+
+fusion:
+  model_type: "gated_mlp"
+
+ablation:
+  run_clip_only: true
+  run_yolo_only: true
+  run_fused: true
+  compare_metrics:
+    - "macro_f1"
+    - "recall"
+    - "precision"
+    - "auprc"
+
+# Use smaller dataset for ablation testing
+training:
+  batch_size: 32
+  epochs: 20
+
+output:
+  checkpoints_dir: "runs/ablation/checkpoints"
+  reports_dir: "runs/ablation/reports"

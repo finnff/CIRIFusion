@@ -1,0 +1,71 @@
+Loading data...
+  data_load_time=12.3s
+/home/sga/miniconda3/lib/python3.13/site-packages/sklearn/model_selection/_split.py:811: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+Train: 80000, Val: 20000
+======================================================================
+MODALITY COMPARISON
+======================================================================
+
+  Training CLIP-only...
+  [CLIP-only] train_time=14.4s (~0.24 min)
+  [CLIP-only] eval_time=0.2s
+
+  CLIP-only                 | AUROC=0.9325 | F1(t=0.5)=0.3588 | F1(opt)=0.4740 | loss=0.0745
+
+  Training YOLO-only...
+  [YOLO-only] train_time=22.1s (~0.37 min)
+  [YOLO-only] eval_time=0.1s
+
+  YOLO-only                 | AUROC=0.7835 | F1(t=0.5)=0.1298 | F1(opt)=0.1617 | loss=0.1206
+
+  Training Places-only...
+  [Places-only] train_time=21.8s (~0.36 min)
+  [Places-only] eval_time=0.1s
+
+  Places-only               | AUROC=0.6320 | F1(t=0.5)=0.1161 | F1(opt)=0.1278 | loss=0.1447
+
+  Training Fused (Gated MLP)...
+  [Fused (Gated MLP)] train_time=12.4s (~0.21 min)
+  [Fused (Gated MLP)] eval_time=0.1s
+
+  Fused (Gated MLP)         | AUROC=0.9378 | F1(t=0.5)=0.3550 | F1(opt)=0.5061 | loss=0.0762
+
+  Training Fused (Transformer)...
+  [Fused (Transformer)] train_time=14.5s (~0.24 min)
+  [Fused (Transformer)] eval_time=0.2s
+
+  Fused (Transformer)       | AUROC=0.9247 | F1(t=0.5)=0.4178 | F1(opt)=0.4986 | loss=0.1147
+
+======================================================================
+SUMMARY
+======================================================================
+  Model                        AUROC  F1(t=0.5)    F1(opt)     Loss
+  ---------------------------------------------------------------
+  CLIP-only                   0.9325     0.3588     0.4740   0.0745
+  YOLO-only                   0.7835     0.1298     0.1617   0.1206
+  Places-only                 0.6320     0.1161     0.1278   0.1447
+  Fused (Gated MLP)           0.9378     0.3550     0.5061   0.0762
+  Fused (Transformer)         0.9247     0.4178     0.4986   0.1147
+
+  Per-class F1 (optimized) — top 15 classes:
+  Class                          CLIP      YOLO    Places  GatedMLP   Transf.    Winner
+  -------------------------------------------------------------------------------------
+  bicycle accident              0.843     0.793     0.429     0.849     0.846  GatedMLP
+  ice storm                     0.799     0.196     0.096     0.825     0.824  GatedMLP
+  volcanic eruption             0.720     0.085     0.524     0.787     0.768  GatedMLP
+  on fire                       0.732     0.175     0.188     0.735     0.744   Transf.
+  bus accident                  0.716     0.626     0.186     0.733     0.727  GatedMLP
+  traffic jam                   0.680     0.496     0.131     0.699     0.680  GatedMLP
+  ship boat accident            0.681     0.583     0.211     0.689     0.694   Transf.
+  car accident                  0.664     0.505     0.290     0.679     0.680   Transf.
+  earthquake                    0.657     0.102     0.186     0.667     0.672   Transf.
+  drought                       0.625     0.097     0.346     0.652     0.652  GatedMLP
+  flooded                       0.612     0.155     0.139     0.645     0.641  GatedMLP
+  snow covered                  0.499     0.144     0.322     0.642     0.618  GatedMLP
+  wildfire                      0.595     0.062     0.073     0.617     0.618   Transf.
+  storm surge                   0.574     0.032     0.129     0.614     0.540  GatedMLP
+  blocked                       0.578     0.389     0.295     0.604     0.607   Transf.
+
+  Saved runs/reports/per_class_f1_per_modality.json
+  Total post-load wall-clock: 89.3s (~1.49 min)

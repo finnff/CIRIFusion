@@ -1,0 +1,42 @@
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Datasets (downloaded separately)
+Incidents1M/
+data/
+eccv_train_images/
+eccv_val_images/
+
+# Raw Incidents1M annotation JSONs + downloaded image folders
+# (we ship download_datasets.py + VisualizeDataset.ipynb only)
+Incidents1M_DL/*.json
+Incidents1M_DL/*_images/
+Incidents1M_DL/*_images_map.json
+
+# Derived features / large artifacts
+Finn/runs/
+Finn/yolo11m.pt
+*.npy
+*.jsonl
+
+# Keep project-level runs/ with results, but ignore re-runs
+runs/tmp/
+runs/experiment*/

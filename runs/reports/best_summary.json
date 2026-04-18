@@ -1,0 +1,420 @@
+{
+  "model_name": "best",
+  "generated_at": "2026-03-26T12:09:22.644409",
+  "metrics": {
+    "accuracy": 0.9592383080755174,
+    "precision_macro": 0.09529131321716396,
+    "recall_macro": 0.5458674806935385,
+    "f1_macro": 0.1449005046775214,
+    "f1_weighted": 0.1449005046775214,
+    "auprc_macro": 0.36739367548518465,
+    "auroc_macro": 0.9616003537395172,
+    "per_class": {
+      "airplane accident": {
+        "precision": 0.1724137931034483,
+        "recall": 0.5555555555555556,
+        "f1": 0.2631578947368421,
+        "support": 9
+      },
+      "bicycle accident": {
+        "precision": 0.9419431279620853,
+        "recall": 0.8745874587458746,
+        "f1": 0.9070165430690246,
+        "support": 909
+      },
+      "blocked": {
+        "precision": 0.09929078014184398,
+        "recall": 0.9655172413793104,
+        "f1": 0.18006430868167203,
+        "support": 29
+      },
+      "burned": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "bus accident": {
+        "precision": 0.08823529411764706,
+        "recall": 0.75,
+        "f1": 0.15789473684210525,
+        "support": 4
+      },
+      "car accident": {
+        "precision": 0.17567567567567569,
+        "recall": 0.8125,
+        "f1": 0.28888888888888886,
+        "support": 16
+      },
+      "collapsed": {
+        "precision": 0.058823529411764705,
+        "recall": 0.6666666666666666,
+        "f1": 0.10810810810810811,
+        "support": 3
+      },
+      "damaged": {
+        "precision": 0.043478260869565216,
+        "recall": 1.0,
+        "f1": 0.08333333333333333,
+        "support": 1
+      },
+      "derecho": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "dirty contamined": {
+        "precision": 0.023809523809523808,
+        "recall": 1.0,
+        "f1": 0.046511627906976744,
+        "support": 3
+      },
+      "drought": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "dust devil": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "dust sand storm": {
+        "precision": 0.05,
+        "recall": 0.5,
+        "f1": 0.09090909090909091,
+        "support": 2
+      },
+      "earthquake": {
+        "precision": 0.10526315789473684,
+        "recall": 0.6666666666666666,
+        "f1": 0.18181818181818182,
+        "support": 3
+      },
+      "fire whirl": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "flooded": {
+        "precision": 0.25,
+        "recall": 0.6,
+        "f1": 0.35294117647058826,
+        "support": 5
+      },
+      "fog": {
+        "precision": 0.11538461538461539,
+        "recall": 1.0,
+        "f1": 0.20689655172413793,
+        "support": 3
+      },
+      "hailstorm": {
+        "precision": 0.11538461538461539,
+        "recall": 0.3333333333333333,
+        "f1": 0.17142857142857143,
+        "support": 9
+      },
+      "heavy rainfall": {
+        "precision": 0.10714285714285714,
+        "recall": 0.5,
+        "f1": 0.17647058823529413,
+        "support": 6
+      },
+      "ice storm": {
+        "precision": 0.09523809523809523,
+        "recall": 0.4,
+        "f1": 0.15384615384615385,
+        "support": 5
+      },
+      "landslide": {
+        "precision": 0.08333333333333333,
+        "recall": 1.0,
+        "f1": 0.15384615384615385,
+        "support": 2
+      },
+      "motorcycle accident": {
+        "precision": 0.10218978102189781,
+        "recall": 0.7777777777777778,
+        "f1": 0.18064516129032257,
+        "support": 18
+      },
+      "mudslide mudflow": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "nuclear explosion": {
+        "precision": 0.07692307692307693,
+        "recall": 0.25,
+        "f1": 0.11764705882352941,
+        "support": 4
+      },
+      "oil spill": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "on fire": {
+        "precision": 0.1875,
+        "recall": 1.0,
+        "f1": 0.3157894736842105,
+        "support": 3
+      },
+      "rockslide rockfall": {
+        "precision": 0.05263157894736842,
+        "recall": 1.0,
+        "f1": 0.1,
+        "support": 2
+      },
+      "ship boat accident": {
+        "precision": 0.05555555555555555,
+        "recall": 0.3333333333333333,
+        "f1": 0.09523809523809523,
+        "support": 6
+      },
+      "sinkhole": {
+        "precision": 0.125,
+        "recall": 0.6,
+        "f1": 0.20689655172413793,
+        "support": 5
+      },
+      "snow covered": {
+        "precision": 0.08333333333333333,
+        "recall": 0.5,
+        "f1": 0.14285714285714285,
+        "support": 2
+      },
+      "snowslide avalanche": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "storm surge": {
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4,
+        "support": 1
+      },
+      "thunderstorm": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "tornado": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "traffic jam": {
+        "precision": 0.12371134020618557,
+        "recall": 1.0,
+        "f1": 0.22018348623853212,
+        "support": 12
+      },
+      "train accident": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "tropical cyclone": {
+        "precision": 0.09090909090909091,
+        "recall": 1.0,
+        "f1": 0.16666666666666666,
+        "support": 1
+      },
+      "truck accident": {
+        "precision": 0.056910569105691054,
+        "recall": 0.6363636363636364,
+        "f1": 0.1044776119402985,
+        "support": 11
+      },
+      "under construction": {
+        "precision": 0.14285714285714285,
+        "recall": 1.0,
+        "f1": 0.25,
+        "support": 4
+      },
+      "van accident": {
+        "precision": 0.08411214953271028,
+        "recall": 1.0,
+        "f1": 0.15517241379310345,
+        "support": 9
+      },
+      "volcanic eruption": {
+        "precision": NaN,
+        "recall": NaN,
+        "f1": NaN,
+        "support": 0
+      },
+      "wildfire": {
+        "precision": 0.03333333333333333,
+        "recall": 1.0,
+        "f1": 0.06451612903225806,
+        "support": 1
+      },
+      "with smoke": {
+        "precision": 0.10714285714285714,
+        "recall": 0.75,
+        "f1": 0.1875,
+        "support": 4
+      }
+    },
+    "auprc_per_class": {
+      "airplane accident": 0.23826349261173135,
+      "bicycle accident": 0.9812582084773672,
+      "blocked": 0.5247367980621181,
+      "burned": NaN,
+      "bus accident": 0.3125,
+      "car accident": 0.46732718399479556,
+      "collapsed": 0.12761904761904763,
+      "damaged": 0.1,
+      "derecho": NaN,
+      "dirty contamined": 0.3144927536231884,
+      "drought": NaN,
+      "dust devil": NaN,
+      "dust sand storm": 0.13703703703703704,
+      "earthquake": 0.38245067497403945,
+      "fire whirl": NaN,
+      "flooded": 0.43824175824175826,
+      "fog": 0.2768115942028986,
+      "hailstorm": 0.09501362728661508,
+      "heavy rainfall": 0.529040152999877,
+      "ice storm": 0.27840234644582473,
+      "landslide": 0.1736111111111111,
+      "motorcycle accident": 0.40573917494579914,
+      "mudslide mudflow": NaN,
+      "nuclear explosion": 0.13660714285714284,
+      "oil spill": 0.012658227848101266,
+      "on fire": 0.6324786324786325,
+      "rockslide rockfall": 0.13333333333333333,
+      "ship boat accident": 0.04946955456823879,
+      "sinkhole": 0.5972473867595819,
+      "snow covered": 0.5196078431372549,
+      "snowslide avalanche": 0.07142857142857142,
+      "storm surge": 1.0,
+      "thunderstorm": NaN,
+      "tornado": NaN,
+      "traffic jam": 0.6533103281742121,
+      "train accident": 0.041666666666666664,
+      "tropical cyclone": 1.0,
+      "truck accident": 0.0577694374664374,
+      "under construction": 0.6597744360902256,
+      "van accident": 0.4448235000408914,
+      "volcanic eruption": NaN,
+      "wildfire": 0.037037037037037035,
+      "with smoke": 0.6616279069767442
+    },
+    "auroc_per_class": {
+      "airplane accident": 0.9369248035914702,
+      "bicycle accident": 0.8376665444322209,
+      "blocked": 0.9410060433700675,
+      "burned": NaN,
+      "bus accident": 0.9864321608040201,
+      "car accident": 0.914674465920651,
+      "collapsed": 0.9712182061579652,
+      "damaged": 0.9909819639278558,
+      "derecho": NaN,
+      "dirty contamined": 0.9765729585006694,
+      "drought": NaN,
+      "dust devil": NaN,
+      "dust sand storm": 0.9854563691073219,
+      "earthquake": 0.925033467202142,
+      "fire whirl": NaN,
+      "flooded": 0.9806841046277667,
+      "fog": 0.9902945113788487,
+      "hailstorm": 0.950280583613917,
+      "heavy rainfall": 0.9575360859348774,
+      "ice storm": 0.9458752515090543,
+      "landslide": 0.9929789368104314,
+      "motorcycle accident": 0.8800543662928985,
+      "mudslide mudflow": NaN,
+      "nuclear explosion": 0.9701005025125629,
+      "oil spill": 0.9218436873747495,
+      "on fire": 0.9963186077643909,
+      "rockslide rockfall": 0.9904714142427282,
+      "ship boat accident": 0.9308492782813025,
+      "sinkhole": 0.986317907444668,
+      "snow covered": 0.9754262788365096,
+      "snowslide avalanche": 0.9869739478957916,
+      "storm surge": 1.0,
+      "thunderstorm": NaN,
+      "tornado": NaN,
+      "traffic jam": 0.9876730834177643,
+      "train accident": 0.9769539078156313,
+      "tropical cyclone": 1.0,
+      "truck accident": 0.8864556496135443,
+      "under construction": 0.9952261306532664,
+      "van accident": 0.9732884399551066,
+      "volcanic eruption": NaN,
+      "wildfire": 0.9739478957915831,
+      "with smoke": 0.978894472361809
+    },
+    "confusion_matrix": [
+      [
+        0.9620419473508194,
+        0.03795805264918064
+      ],
+      [
+        0.14794520547945206,
+        0.852054794520548
+      ]
+    ],
+    "threshold": 0.5,
+    "f1_opt_macro": 0.4130925469283209,
+    "per_class_f1_opt": {
+      "airplane accident": 0.37037037037037035,
+      "bicycle accident": 0.9574920297555791,
+      "blocked": 0.5423728813559322,
+      "burned": 0.0,
+      "bus accident": 0.42857142857142855,
+      "car accident": 0.56,
+      "collapsed": 0.25,
+      "damaged": 0.08333333333333333,
+      "derecho": 0.0,
+      "dirty contamined": 0.4,
+      "drought": 0.0,
+      "dust devil": 0.0,
+      "dust sand storm": 0.18181818181818182,
+      "earthquake": 0.5,
+      "fire whirl": 0.0,
+      "flooded": 0.5454545454545454,
+      "fog": 0.3333333333333333,
+      "hailstorm": 0.17543859649122806,
+      "heavy rainfall": 0.6666666666666666,
+      "ice storm": 0.3333333333333333,
+      "landslide": 0.2857142857142857,
+      "motorcycle accident": 0.41379310344827586,
+      "mudslide mudflow": 0.0,
+      "nuclear explosion": 0.18181818181818182,
+      "oil spill": 0.024096385542168676,
+      "on fire": 0.5,
+      "rockslide rockfall": 0.2857142857142857,
+      "ship boat accident": 0.09523809523809523,
+      "sinkhole": 0.5714285714285714,
+      "snow covered": 0.6666666666666666,
+      "snowslide avalanche": 0.125,
+      "storm surge": 1.0,
+      "thunderstorm": 0.0,
+      "tornado": 0.0,
+      "traffic jam": 0.6,
+      "train accident": 0.0625,
+      "tropical cyclone": 1.0,
+      "truck accident": 0.10714285714285714,
+      "under construction": 0.6666666666666666,
+      "van accident": 0.4,
+      "volcanic eruption": 0.0,
+      "wildfire": 0.06451612903225806,
+      "with smoke": 0.6666666666666666
+    }
+  }
+}

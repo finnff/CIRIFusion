@@ -1,0 +1,59 @@
+/home/sga/miniconda3/lib/python3.13/site-packages/sklearn/model_selection/_split.py:811: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+Loading data...
+Train: 16000, Val: 4000
+======================================================================
+MODALITY COMPARISON
+======================================================================
+
+  Training CLIP-only...
+
+  CLIP-only                 | AUROC=0.8846 | F1(t=0.5)=0.2515 | F1(opt)=0.3321 | loss=0.0592
+
+  Training YOLO-only...
+
+  YOLO-only                 | AUROC=0.8134 | F1(t=0.5)=0.0654 | F1(opt)=0.1154 | loss=0.0757
+
+  Training Places-only...
+
+  Places-only               | AUROC=0.6270 | F1(t=0.5)=0.0799 | F1(opt)=0.1089 | loss=0.0890
+
+  Training Fused (Gated MLP)...
+
+  Fused (Gated MLP)         | AUROC=0.8982 | F1(t=0.5)=0.2302 | F1(opt)=0.4077 | loss=0.0729
+
+  Training Fused (Transformer)...
+
+  Fused (Transformer)       | AUROC=0.8765 | F1(t=0.5)=0.2686 | F1(opt)=0.3893 | loss=0.0843
+
+======================================================================
+SUMMARY
+======================================================================
+  Model                        AUROC  F1(t=0.5)    F1(opt)     Loss
+  ---------------------------------------------------------------
+  CLIP-only                   0.8846     0.2515     0.3321   0.0592
+  YOLO-only                   0.8134     0.0654     0.1154   0.0757
+  Places-only                 0.6270     0.0799     0.1089   0.0890
+  Fused (Gated MLP)           0.8982     0.2302     0.4077   0.0729
+  Fused (Transformer)         0.8765     0.2686     0.3893   0.0843
+
+  Per-class F1 (optimized) — top 15 classes:
+  Class                          CLIP      YOLO    Places  GatedMLP   Transf.    Winner
+  -------------------------------------------------------------------------------------
+  bicycle accident              0.899     0.873     0.877     0.909     0.907  GatedMLP
+  earthquake                    0.761     0.122     0.267     0.758     0.747      CLIP
+  on fire                       0.678     0.182     0.222     0.676     0.733   Transf.
+  flooded                       0.653     0.057     0.067     0.630     0.596      CLIP
+  drought                       0.504     0.167     0.400     0.585     0.630   Transf.
+  with smoke                    0.569     0.240     0.167     0.593     0.582  GatedMLP
+  heavy rainfall                0.562     0.018     0.042     0.588     0.541  GatedMLP
+  dirty contamined              0.491     0.065     0.281     0.571     0.567  GatedMLP
+  wildfire                      0.500     0.030     0.068     0.552     0.500  GatedMLP
+  car accident                  0.469     0.222     0.117     0.549     0.505  GatedMLP
+  volcanic eruption             0.435     0.056     0.364     0.545     0.476  GatedMLP
+  blocked                       0.493     0.284     0.113     0.524     0.498  GatedMLP
+  fog                           0.410     0.109     0.092     0.459     0.507   Transf.
+  under construction            0.421     0.091     0.088     0.500     0.408  GatedMLP
+  burned                        0.489     0.034     0.150     0.457     0.357      CLIP
+
+  Saved runs/reports/per_class_f1_per_modality.json

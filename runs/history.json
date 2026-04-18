@@ -1,0 +1,292 @@
+{
+  "history": [
+    {
+      "train_loss": 0.20719633937472165,
+      "num_batches": 404,
+      "epoch": 1,
+      "lr": 0.0005,
+      "val_loss": 0.12431109729822319,
+      "val_f1_macro": 0.3200225204547654
+    },
+    {
+      "train_loss": 0.1414312403833512,
+      "num_batches": 404,
+      "epoch": 2,
+      "lr": 0.0004995066821070679,
+      "val_loss": 0.11974541219596815,
+      "val_f1_macro": 0.3492602032168731
+    },
+    {
+      "train_loss": 0.1328581195730384,
+      "num_batches": 404,
+      "epoch": 3,
+      "lr": 0.0004980286753286195,
+      "val_loss": 0.11717249777647529,
+      "val_f1_macro": 0.35769981630079883
+    },
+    {
+      "train_loss": 0.12841322647389208,
+      "num_batches": 404,
+      "epoch": 4,
+      "lr": 0.0004955718126821722,
+      "val_loss": 0.11582401855894835,
+      "val_f1_macro": 0.36107720471946037
+    },
+    {
+      "train_loss": 0.12515642929195178,
+      "num_batches": 404,
+      "epoch": 5,
+      "lr": 0.0004921457902821578,
+      "val_loss": 0.11497585036524452,
+      "val_f1_macro": 0.3637459186520526
+    },
+    {
+      "train_loss": 0.12268835536692993,
+      "num_batches": 404,
+      "epoch": 6,
+      "lr": 0.00048776412907378846,
+      "val_loss": 0.11436179232331786,
+      "val_f1_macro": 0.3666610842805445
+    },
+    {
+      "train_loss": 0.12054522287580047,
+      "num_batches": 404,
+      "epoch": 7,
+      "lr": 0.0004824441214720629,
+      "val_loss": 0.11362380726207601,
+      "val_f1_macro": 0.36033950035820456
+    },
+    {
+      "train_loss": 0.11860791396460321,
+      "num_batches": 404,
+      "epoch": 8,
+      "lr": 0.00047620676311650495,
+      "val_loss": 0.1132403815736865,
+      "val_f1_macro": 0.35685020827025843
+    },
+    {
+      "train_loss": 0.11680815772771246,
+      "num_batches": 404,
+      "epoch": 9,
+      "lr": 0.0004690766700109659,
+      "val_loss": 0.11298868026916344,
+      "val_f1_macro": 0.3688673892699211
+    },
+    {
+      "train_loss": 0.11528942499789271,
+      "num_batches": 404,
+      "epoch": 10,
+      "lr": 0.00046108198137550377,
+      "val_loss": 0.11294815796289114,
+      "val_f1_macro": 0.37049218478438917
+    },
+    {
+      "train_loss": 0.11368972996231352,
+      "num_batches": 404,
+      "epoch": 11,
+      "lr": 0.0004522542485937368,
+      "val_loss": 0.11283783183091937,
+      "val_f1_macro": 0.36513673505621946
+    },
+    {
+      "train_loss": 0.11250907728577604,
+      "num_batches": 404,
+      "epoch": 12,
+      "lr": 0.00044262831069394727,
+      "val_loss": 0.11277452439512356,
+      "val_f1_macro": 0.37320398956317735
+    },
+    {
+      "train_loss": 0.11106036275182621,
+      "num_batches": 404,
+      "epoch": 13,
+      "lr": 0.0004322421568553528,
+      "val_loss": 0.11258692452960675,
+      "val_f1_macro": 0.35729971339134764
+    },
+    {
+      "train_loss": 0.10975871141077859,
+      "num_batches": 404,
+      "epoch": 14,
+      "lr": 0.00042113677648217214,
+      "val_loss": 0.11326960924238262,
+      "val_f1_macro": 0.36724966820922245
+    },
+    {
+      "train_loss": 0.10866247574881752,
+      "num_batches": 404,
+      "epoch": 15,
+      "lr": 0.0004093559974371724,
+      "val_loss": 0.11306704650863562,
+      "val_f1_macro": 0.36899758208028643
+    },
+    {
+      "train_loss": 0.10748050387690564,
+      "num_batches": 404,
+      "epoch": 16,
+      "lr": 0.0003969463130731183,
+      "val_loss": 0.11340110324839554,
+      "val_f1_macro": 0.358114928050928
+    },
+    {
+      "train_loss": 0.10632232550789814,
+      "num_batches": 404,
+      "epoch": 17,
+      "lr": 0.0003839566987447491,
+      "val_loss": 0.11343327411773181,
+      "val_f1_macro": 0.3642577159659778
+    },
+    {
+      "train_loss": 0.1052331472793133,
+      "num_batches": 404,
+      "epoch": 18,
+      "lr": 0.0003704384185254288,
+      "val_loss": 0.11436137154993445,
+      "val_f1_macro": 0.36644514824681956
+    },
+    {
+      "train_loss": 0.10449655259968621,
+      "num_batches": 404,
+      "epoch": 19,
+      "lr": 0.0003564448228912681,
+      "val_loss": 0.1146251030340053,
+      "val_f1_macro": 0.36827729869683856
+    },
+    {
+      "train_loss": 0.10338905221312353,
+      "num_batches": 404,
+      "epoch": 20,
+      "lr": 0.00034203113817116946,
+      "val_loss": 0.11476094769959402,
+      "val_f1_macro": 0.3623188258661385
+    },
+    {
+      "train_loss": 0.10250884513970059,
+      "num_batches": 404,
+      "epoch": 21,
+      "lr": 0.00032725424859373676,
+      "val_loss": 0.11574501230722607,
+      "val_f1_macro": 0.35981515666951186
+    },
+    {
+      "train_loss": 0.10178703574998545,
+      "num_batches": 404,
+      "epoch": 22,
+      "lr": 0.00031217247179121356,
+      "val_loss": 0.11606687137691102,
+      "val_f1_macro": 0.36412721273381066
+    }
+  ],
+  "best_score": 0.11258692452960675,
+  "model_type": "gated_mlp",
+  "config": {
+    "data_paths": {
+      "images": "/mnt/CRUCIAL4K/DataScience_25_CVIC_GIS/project/Incidents1M_DL/eccv_train_images",
+      "clip_embeddings": "./data/clip_embeddings",
+      "yolo_detections": "./Finn/runs/yolo_detections/eccv_train",
+      "labels": "./Finn/runs/eccv_train_corrected.json"
+    },
+    "fusion": {
+      "model_type": "gated_mlp",
+      "clip_dim": 512,
+      "yolo_dim": 237,
+      "hidden_dim": 512,
+      "num_classes": 43,
+      "dropout": 0.3,
+      "places_dim": 49,
+      "gated_mlp": {
+        "clip_projection": null,
+        "yolo_projection": null
+      },
+      "multimodal_transformer": {
+        "num_heads": 8,
+        "num_layers": 2,
+        "ff_multiplier": 4
+      },
+      "incident_labels": [
+        "airplane accident",
+        "bicycle accident",
+        "blocked",
+        "burned",
+        "bus accident",
+        "car accident",
+        "collapsed",
+        "damaged",
+        "derecho",
+        "dirty contamined",
+        "drought",
+        "dust devil",
+        "dust sand storm",
+        "earthquake",
+        "fire whirl",
+        "flooded",
+        "fog",
+        "hailstorm",
+        "heavy rainfall",
+        "ice storm",
+        "landslide",
+        "motorcycle accident",
+        "mudslide mudflow",
+        "nuclear explosion",
+        "oil spill",
+        "on fire",
+        "rockslide rockfall",
+        "ship boat accident",
+        "sinkhole",
+        "snow covered",
+        "snowslide avalanche",
+        "storm surge",
+        "thunderstorm",
+        "tornado",
+        "traffic jam",
+        "train accident",
+        "tropical cyclone",
+        "truck accident",
+        "under construction",
+        "van accident",
+        "volcanic eruption",
+        "wildfire",
+        "with smoke"
+      ]
+    },
+    "training": {
+      "batch_size": 1024,
+      "epochs": 50,
+      "lr": 0.0005,
+      "lr_finetune": 3e-05,
+      "weight_decay": 0.0001,
+      "grad_clip_norm": 1.0,
+      "num_workers": 0,
+      "train_split": 0.8,
+      "yolo_min_confidence": 0.25,
+      "early_stopping_patience": 10,
+      "scheduler": "cosine",
+      "seed": 42,
+      "num_samples": 0,
+      "k_folds": 5
+    },
+    "metrics": {
+      "primary": "macro_f1",
+      "secondary": [
+        "weighted_f1",
+        "recall",
+        "precision"
+      ],
+      "threshold": 0.5
+    },
+    "ablation": {
+      "run_clip_only": true,
+      "run_yolo_only": true,
+      "run_fused": true,
+      "compare_metrics": [
+        "macro_f1",
+        "recall"
+      ]
+    },
+    "output": {
+      "checkpoints_dir": "runs/{model_type}/checkpoints",
+      "reports_dir": "runs/{model_type}/reports",
+      "history_file": "runs/{model_type}/history.json"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Core ML/DL
+torch>=2.0
+numpy
+scikit-learn
+
+# CLIP
+open-clip-torch
+
+# YOLO
+ultralytics>=8.3
+
+# Image processing
+Pillow
+opencv-python
+
+# Config
+PyYAML
+python-dotenv
+
+# Visualization (optional, for report generation)
+matplotlib
+seaborn
+
+# Multi-label stratification (optional, fallback to sklearn KFold)
+iterative-stratification
+
+# Progress bars
+tqdm
+
+# TensorFlow (only needed for Xander/train/train_places_tf.py)
+# Uncomment if needed:
+# tensorflow

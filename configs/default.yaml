@@ -1,0 +1,115 @@
+# CIRI Default Configuration
+# Classification of Incident-Related Imagery
+
+# Data paths (use ${ENV_VAR} for environment variable substitution)
+data_paths:
+  images: "${ECCV_TRAIN_IMAGES_DIR}"
+  clip_embeddings: "${CLIP_EMBEDDINGS_DIR}"
+  yolo_detections: "${YOLO_DETECTIONS_DIR}"
+  labels: "${LABELS_JSON}"
+
+# Fusion model configuration
+fusion:
+  model_type: "gated_mlp"
+  clip_dim: 512
+  yolo_dim: 237
+  hidden_dim: 512
+  num_classes: 43
+  dropout: 0.3
+  places_dim: 49
+
+  gated_mlp:
+    clip_projection: null
+    yolo_projection: null
+
+  multimodal_transformer:
+    num_heads: 8
+    num_layers: 2
+    ff_multiplier: 4
+
+  incident_labels:
+    - "airplane accident"
+    - "bicycle accident"
+    - "blocked"
+    - "burned"
+    - "bus accident"
+    - "car accident"
+    - "collapsed"
+    - "damaged"
+    - "derecho"
+    - "dirty contamined"
+    - "drought"
+    - "dust devil"
+    - "dust sand storm"
+    - "earthquake"
+    - "fire whirl"
+    - "flooded"
+    - "fog"
+    - "hailstorm"
+    - "heavy rainfall"
+    - "ice storm"
+    - "landslide"
+    - "motorcycle accident"
+    - "mudslide mudflow"
+    - "nuclear explosion"
+    - "oil spill"
+    - "on fire"
+    - "rockslide rockfall"
+    - "ship boat accident"
+    - "sinkhole"
+    - "snow covered"
+    - "snowslide avalanche"
+    - "storm surge"
+    - "thunderstorm"
+    - "tornado"
+    - "traffic jam"
+    - "train accident"
+    - "tropical cyclone"
+    - "truck accident"
+    - "under construction"
+    - "van accident"
+    - "volcanic eruption"
+    - "wildfire"
+    - "with smoke"
+
+# Training configuration
+training:
+  batch_size: 1024
+  epochs: 50
+  lr: 0.0005
+  lr_finetune: 0.00003
+  weight_decay: 0.0001
+  grad_clip_norm: 1.0
+  num_workers: 0
+  train_split: 0.8
+  yolo_min_confidence: 0.25
+  early_stopping_patience: 10
+  scheduler: "cosine"
+  seed: 42
+  num_samples: 0
+
+  k_folds: 5
+
+# Metrics configuration
+metrics:
+  primary: "macro_f1"
+  secondary:
+    - "weighted_f1"
+    - "recall"
+    - "precision"
+  threshold: 0.5
+
+# Ablation study configuration
+ablation:
+  run_clip_only: true
+  run_yolo_only: true
+  run_fused: true
+  compare_metrics:
+    - "macro_f1"
+    - "recall"
+
+# Output configuration
+output:
+  checkpoints_dir: "runs/{model_type}/checkpoints"
+  reports_dir: "runs/{model_type}/reports"
+  history_file: "runs/{model_type}/history.json"
